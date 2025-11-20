@@ -1,0 +1,122 @@
+export const users = [
+  {
+    id: 1,
+    name: "Jese Leos",
+    avatar: "/images/users/jese.png",
+    role: "Administrator",
+    status: "Active",
+    social: ["facebook", "twitter", "github", "google"],
+    promote: false,
+    rating: 4.7,
+    ratingTrend: "up",
+    lastLogin: "20 Nov 2022"
+  },
+  {
+    id: 2,
+    name: "Bonnie Green",
+    avatar: "/images/users/bonnie.png",
+    role: "Viewer",
+    status: "Active",
+    social: ["facebook", "twitter", "google"],
+    promote: true,
+    rating: 3.9,
+    ratingTrend: "down",
+    lastLogin: "23 Nov 2022"
+  },
+  {
+    id: 3,
+    name: "Leslie Livingston",
+    avatar: "/images/users/leslie.png",
+    role: "Moderator",
+    status: "Inactive",
+    social: ["facebook", "github", "google"],
+    promote: false,
+    rating: 4.8,
+    ratingTrend: "up",
+    lastLogin: "19 Nov 2022"
+  },
+  {
+    id: 4,
+    name: "Micheal Gough",
+    avatar: "/images/users/micheal.png",
+    role: "Moderator",
+    status: "Active",
+    social: ["facebook", "twitter", "google", "instagram", "+2"],
+    promote: true,
+    rating: 5.0,
+    ratingTrend: "up",
+    lastLogin: "27 Nov 2022"
+  },
+  {
+    id: 5,
+    name: "Joseph McFall",
+    avatar: "/images/users/joseph.png",
+    role: "Viewer",
+    status: "Active",
+    social: ["facebook", "github", "google"],
+    promote: false,
+    rating: 4.2,
+    ratingTrend: "down",
+    lastLogin: "20 Nov 2022"
+  },
+  {
+    id: 6,
+    name: "Robert Brown",
+    avatar: "/images/users/robert.png",
+    role: "Viewer",
+    status: "Inactive",
+    social: ["facebook", "twitter", "google"],
+    promote: false,
+    rating: 4.5,
+    ratingTrend: "up",
+    lastLogin: "20 Nov 2022"
+  },
+  {
+    id: 7,
+    name: "Karen Nelson",
+    avatar: "/images/users/karen.png",
+    role: "Viewer",
+    status: "Inactive",
+    social: ["facebook", "twitter", "google"],
+    promote: false,
+    rating: 4.1,
+    ratingTrend: "down",
+    lastLogin: "18 Nov 2022"
+  },
+  {
+    id: 8,
+    name: "Helene Engels",
+    avatar: "/images/users/helene.png",
+    role: "Moderator",
+    status: "Active",
+    social: ["facebook", "twitter", "google"],
+    promote: true,
+    rating: 3.8,
+    ratingTrend: "down",
+    lastLogin: "27 Nov 2022"
+  },
+  {
+    id: 9,
+    name: "Lana Byrd",
+    avatar: "/images/users/lana.png",
+    role: "Viewer",
+    status: "Active",
+    social: ["facebook", "github", "google"],
+    promote: false,
+    rating: 4.8,
+    ratingTrend: "up",
+    lastLogin: "20 Nov 2022"
+  },
+  {
+    id: 10,
+    name: "Neil Sims",
+    avatar: "/images/users/neil.png",
+    role: "Moderator",
+    status: "Inactive",
+    social: ["facebook", "twitter", "github", "google"],
+    promote: false,
+    rating: 5.0,
+    ratingTrend: "up",
+    lastLogin: "20 Nov 2022"
+  }
+];
